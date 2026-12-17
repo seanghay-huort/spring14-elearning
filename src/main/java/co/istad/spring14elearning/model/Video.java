@@ -18,7 +18,7 @@ public class Video {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
 
-    private String duration;
+    private Float duration;
     private Boolean isDeleted = false;
     private Boolean isPublished = false;
     private String slug;
